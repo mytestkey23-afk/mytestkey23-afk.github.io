@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda de E‑Books</title>
+  <!-- Conexión a estilos externos -->
+  <link rel="stylesheet" href="style/styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Tienda de E‑Books</h1>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#carrito">Carrito</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Bienvenido a la mejor tienda de e‑books</h2>
+    <p>Descubre, compra y descarga tus libros digitales al instante.</p>
+    <a href="#catalogo" class="btn">Ver catálogo</a>
+  </section>
+
+  <!-- CATÁLOGO DE E‑BOOKS -->
+  <section id="catalogo" class="catalogo">
+    <h2>Catálogo de e‑books</h2>
+    <div class="grid">
+      <!-- Producto 1 -->
+      <div class="card">
+        <h3>Guía para Emprender</h3>
+        <p>Aprende a crear negocios digitales desde cero.</p>
+        <button onclick="agregarAlCarrito('Guía para Emprender', 149)">Agregar - $149</button>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="card">
+        <h3>Productividad Máxima</h3>
+        <p>Mejora tu enfoque y multiplica tus resultados.</p>
+        <button onclick="agregarAlCarrito('Productividad Máxima', 129)">Agregar - $129</button>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="card">
+        <h3>Tienda Digital Sin Inventario</h3>
+        <p>Cómo crear una tienda online completamente automatizada.</p>
+        <button onclick="agregarAlCarrito('Tienda Digital Sin Inventario', 199)">Agregar - $199</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRITO -->
+  <section id="carrito">
+    <h2>Carrito de compras</h2>
+    <div id="lista-carrito"></div>
+    <p id="total"></p>
+    <button onclick="vaciarCarrito()">Vaciar carrito</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+    <p>© 2025 Tienda de E‑Books. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script/app.js"></script>
+</body>
+</html>
